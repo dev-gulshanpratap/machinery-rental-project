@@ -1,6 +1,9 @@
 # 🏭 MachineryRent — Industrial Machinery Rental System
 ### Complete PHP + XAMPP Project
 
+[![CI](https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-gulshanpratap/machinery-rental-project/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](./LICENSE)
+
 ---
 
 ## 📋 SETUP INSTRUCTIONS
